@@ -1,8 +1,17 @@
-### FSD Project
-1. Make required folders.
-2. Inside backend folder use => npm init -y for initialization 
-3. Install nodemon 
-4. Change type to "module" and inside test add start and dev.
-5. Install express
-6. Make a main js file and import express in there.
-7. 
+# React + Vite
+## Expanding the ESLint configuration
+
+# React using Vite
+
+1. stop the server (ctrl c)
+2. run the server
+> npm run dev
+
+# React Components
+1. js function that musr contain return html contents
+2. file must be saved with .jsx
+3. filename must start with captal letter
+    ex: App, Book, User, Product
+4. Component can be called as html tags
+    ex: <App /> <Book /> <User /> 
+5. Must be closed during rendering

@@ -17,7 +17,7 @@ One of the most important module in Node.js, origianlly designed for building sc
 - 400 -> Bad Request
 - 401 -> unauthorized
 - 403 -> forbidden
-- 404 ->not found
+- 404 -> not found
 - 500 -> Internal server error
 
 ### Server can send to the client

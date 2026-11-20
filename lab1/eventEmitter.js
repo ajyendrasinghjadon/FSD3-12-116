@@ -9,11 +9,11 @@ const start = () => {
 };
 
 const working = (name) => {
-  console.log(`${name}, add items to cart`);
+  console.log(`${name}, added items to cart`);
 };
 
 const checkout = (name) => {
-  console.log(`${name}, proceed to checkout`);
+  console.log(`${name}, proceeds to checkout`);
 };
 
 const task = new EventEmitter();

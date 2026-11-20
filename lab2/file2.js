@@ -36,6 +36,7 @@ const deleteData = async (filename) => {
     console.log(e.message);
   }
 };
+
 // If a function uses await keyword then the function must be asynchronous.
 
 const data = await readData("file4.js");
