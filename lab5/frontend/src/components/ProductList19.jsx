@@ -14,6 +14,7 @@ const ProductList19 = () => {
           throw new Error("Failed to fetch products");
         }
 
+        
         const data = await response.json();
         setProducts(data.products);
       } catch (error) {
